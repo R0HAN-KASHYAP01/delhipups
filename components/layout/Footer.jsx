@@ -7,6 +7,7 @@ const exploreLinks = [
   { href: "/", label: "Home" },
   { href: "/dogs", label: "Dog Breeds" },
   { href: "/cats", label: "Cat Breeds" },
+  { href: "/services", label: "Pet Services" },
   { href: "/search", label: "Search Breeds" },
 ];
 

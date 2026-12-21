@@ -6,6 +6,7 @@ import {
 import Hero from "../components/home/Hero";
 import BreedSection from "../components/home/BreedSection";
 import CategorySection from "../components/home/CategorySection";
+import ServicesSection from "../components/home/ServicesSection";
 import WhyChooseUs from "../components/home/WhyChooseUs";
 import CareGuidance from "../components/home/CareGuidance";
 import ContactCta from "../components/home/ContactCta";
@@ -53,7 +54,9 @@ export default async function HomePage() {
         background="bg-white"
       />
 
-      <CategorySection counts={counts} />
+            <CategorySection counts={counts} />
+
+      <ServicesSection />
 
       <BreedSection
         id="popular-breeds"

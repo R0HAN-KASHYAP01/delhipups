@@ -13,6 +13,7 @@ const links = [
   { href: "/", label: "Home" },
   { href: "/dogs", label: "Dogs" },
   { href: "/cats", label: "Cats" },
+  { href: "/services", label: "Services" },
   { href: "/about", label: "About Us" },
   { href: "/contact", label: "Contact" },
 ];
