@@ -29,7 +29,7 @@ function SidebarContent({ email, pathname, onNavigate }) {
     <div className="flex h-full flex-col">
       <div className="px-6 py-6">
         <p className="font-display text-2xl font-semibold text-brand-600">
-          Breedwise
+          DelhiPups
         </p>
         <p className="text-xs uppercase tracking-wide text-muted">Admin</p>
       </div>
@@ -100,7 +100,7 @@ export default function AdminShell({ email, children }) {
       {/* Mobile top bar */}
       <header className="sticky top-0 z-40 flex items-center justify-between border-b border-ink/10 bg-white px-4 py-3 lg:hidden">
         <p className="font-display text-xl font-semibold text-brand-600">
-          Breedwise <span className="text-xs text-muted">Admin</span>
+          DelhiPups <span className="text-xs text-muted">Admin</span>
         </p>
         <button
           type="button"

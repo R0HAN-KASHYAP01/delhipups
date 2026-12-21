@@ -59,7 +59,7 @@ export default async function HomePage() {
         id="popular-breeds"
         eyebrow="Popular breeds"
         title="What everyone is exploring"
-        description="The most viewed breed profiles on Breedwise."
+        description="The most viewed breed profiles on DelhiPups."
         breeds={popularBreeds}
         emptyTitle="No popular breeds yet"
         emptyDescription="Popular breeds will appear here as people explore."

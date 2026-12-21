@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Breedwise | Discover Dog & Cat Breeds";
+export const alt = "DelhiPups | Discover Dog & Cat Breeds";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -11,6 +11,7 @@ export default function OpenGraphImage() {
     (
       <div
         style={{
+          position: "relative",
           width: "100%",
           height: "100%",
           display: "flex",
@@ -20,15 +21,30 @@ export default function OpenGraphImage() {
           padding: "72px",
         }}
       >
+        {/* Dog silhouette behind the text */}
+        <svg
+          width="520"
+          height="520"
+          viewBox="0 0 64 64"
+          style={{ position: "absolute", right: 40, top: 60 }}
+        >
+          <g fill="#c9532a" fillOpacity="0.14">
+            <path d="M14 14C6 14 3 28 6 40c2 6 9 6 12-2l2-18z" />
+            <path d="M50 14c8 0 11 14 8 26-2 6-9 6-12-2l-2-18z" />
+            <path d="M32 10C20 10 15 19 15 30c0 6 2 10 5 13 2 5 6 11 12 11s10-6 12-11c3-3 5-7 5-13 0-11-5-20-17-20z" />
+          </g>
+        </svg>
+
         <div
           style={{
             display: "flex",
-            fontSize: 44,
+            fontSize: 52,
             fontWeight: 700,
-            color: "#c9532a",
+            color: "#1f2933",
           }}
         >
-          Breedwise
+          Delhi
+          <span style={{ color: "#c9532a" }}>Pups</span>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column" }}>

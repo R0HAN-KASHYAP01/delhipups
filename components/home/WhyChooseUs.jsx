@@ -32,7 +32,7 @@ export default function WhyChooseUs() {
       <Container>
         <SectionHeading
           titleId="why-title"
-          eyebrow="Why Breedwise"
+          eyebrow="Why DelhiPups"
           title="Built to help you choose with confidence"
           align="center"
         />

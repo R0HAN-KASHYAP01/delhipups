@@ -1,18 +1,18 @@
 import Link from "next/link";
-import { PawPrint } from "lucide-react";
+import DogMark from "./DogMark";
 
 export default function Logo({ className = "" }) {
   return (
     <Link
       href="/"
-      aria-label="Breedwise home"
-      className={`inline-flex items-center gap-2 ${className}`}
+      aria-label="DelhiPups home"
+      className={`relative inline-flex items-center py-1 pl-10 pr-1 ${className}`}
     >
-      <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-white">
-        <PawPrint size={20} aria-hidden="true" />
-      </span>
-      <span className="font-display text-xl font-semibold tracking-tight">
-        Breedwise
+      {/* Dog face sitting just behind the start of the name */}
+      <DogMark className="pointer-events-none absolute left-0 top-1/2 h-11 w-11 -translate-y-1/2" />
+
+      <span className="relative font-display text-xl font-semibold tracking-tight">
+        Delhi<span className="text-brand-600">Pups</span>
       </span>
     </Link>
   );

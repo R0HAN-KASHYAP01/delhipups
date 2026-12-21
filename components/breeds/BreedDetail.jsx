@@ -27,7 +27,7 @@ import BreedGallery from "./BreedGallery";
 import BreedFaq from "./BreedFaq";
 import LevelMeter from "./LevelMeter";
 import BreedViewTracker from "./BreedViewTracker";
-
+import WhatsAppButton from "./WhatsAppButton";
 const meters = [
   { key: "energy_level", label: "Energy level", icon: Activity },
   { key: "grooming_needs", label: "Grooming needs", icon: Scissors },
@@ -104,7 +104,8 @@ function FitRow({ icon: Icon, title, text }) {
   );
 }
 
-export default async function BreedDetail({ breed, preview = false }) {  const related = await getRelatedBreeds(breed, 4);
+export default async function BreedDetail({ breed, preview = false }) {
+  const related = await getRelatedBreeds(breed, 4);
 
   const isCat = breed.animal_type === "cat";
   const typeWord = isCat ? "cat" : "dog";
@@ -134,7 +135,7 @@ export default async function BreedDetail({ breed, preview = false }) {  const r
 
   return (
     <>
-            {!preview && <BreedViewTracker breedId={breed.id} />}
+      {!preview && <BreedViewTracker breedId={breed.id} />}
 
       {/* Top: breadcrumb, gallery, summary */}
       <section className="py-8 lg:py-12">
@@ -195,6 +196,10 @@ export default async function BreedDetail({ breed, preview = false }) {  const r
                 <Stat icon={Ruler} label="Height" value={height} />
                 <Stat icon={Weight} label="Weight" value={weight} />
               </dl>
+
+              <div className="mt-8">
+                <WhatsAppButton breed={breed} />
+              </div>
             </div>
           </div>
         </Container>

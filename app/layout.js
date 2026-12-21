@@ -21,8 +21,8 @@ export const metadata = {
     process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
   ),
   title: {
-    default: "Breedwise | Discover Dog & Cat Breeds",
-    template: "%s | Breedwise",
+    default: "DelhiPups | Discover Dog & Cat Breeds",
+    template: "%s | DelhiPups",
   },
   description:
     "Explore dog and cat breeds, compare temperaments, care needs and more, all in one place.",

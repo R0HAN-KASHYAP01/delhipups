@@ -7,7 +7,7 @@ import Reveal from "../../components/ui/Reveal";
 export const metadata = {
   title: "About Us",
   description:
-    "Breedwise is a dog and cat breed information platform committed to informed choices, animal welfare and responsible pet ownership.",
+    "DelhiPups is a dog and cat breed information platform committed to informed choices, animal welfare and responsible pet ownership.",
   alternates: { canonical: "/about" },
 };
 
@@ -49,13 +49,13 @@ export default function AboutPage() {
       <section className="border-b border-ink/5 bg-white py-12 sm:py-16">
         <Container>
           <p className="text-sm font-semibold uppercase tracking-wider text-brand-600">
-            About Breedwise
+            About DelhiPups
           </p>
           <h1 className="mt-2 max-w-3xl font-display text-4xl font-semibold leading-tight sm:text-5xl">
             Helping people understand the animals they love
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted">
-            Breedwise is a place to explore dog and cat breeds in depth, so that
+            DelhiPups is a place to explore dog and cat breeds in depth, so that
             every home can find a companion it is truly ready for.
           </p>
         </Container>
@@ -152,7 +152,7 @@ export default function AboutPage() {
                   An information platform, never a marketplace
                 </h2>
                 <p className="mt-2 max-w-3xl leading-relaxed text-ink/80">
-                  Breedwise does not list, sell, price or broker animals, and we
+                  DelhiPups does not list, sell, price or broker animals, and we
                   never will. Our content is general information to help you
                   learn. It is not veterinary advice, so please speak with a
                   qualified vet about any individual animal.

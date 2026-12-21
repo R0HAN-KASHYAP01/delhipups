@@ -23,7 +23,7 @@ const reasons = [
   {
     icon: Mail,
     title: "Ask a question",
-    text: "Unsure how something works on Breedwise? Just ask.",
+    text: "Unsure how something works on DelhiPups? Just ask.",
   },
   {
     icon: Handshake,

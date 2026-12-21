@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Logo from "./Logo";
 import Container from "../ui/Container";
+import { InstagramIcon, FacebookIcon } from "../ui/SocialIcons";
 
 const exploreLinks = [
   { href: "/", label: "Home" },
@@ -15,10 +16,16 @@ const companyLinks = [
 ];
 
 const socialLinks = [
-  { href: "https://www.instagram.com/", label: "Instagram" },
-  { href: "https://www.facebook.com/", label: "Facebook" },
-  { href: "https://www.youtube.com/", label: "YouTube" },
-  { href: "https://x.com/", label: "X" },
+  {
+    href: "https://www.instagram.com/delhipups",
+    label: "Instagram",
+    icon: InstagramIcon,
+  },
+  {
+    href: "https://www.facebook.com/share/1cHx8oSdSb/",
+    label: "Facebook",
+    icon: FacebookIcon,
+  },
 ];
 
 function FooterColumn({ title, children }) {
@@ -39,7 +46,7 @@ export default function Footer() {
         <div className="sm:col-span-2 lg:col-span-1">
           <Logo />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">
-            Breedwise helps you discover dog and cat breeds and understand what
+            DelhiPups helps you discover dog and cat breeds and understand what
             life with them is really like. We are an information platform. We
             never sell or list animals.
           </p>
@@ -66,15 +73,16 @@ export default function Footer() {
         </FooterColumn>
 
         <FooterColumn title="Follow us">
-          {socialLinks.map((link) => (
-            <li key={link.label}>
+          {socialLinks.map(({ href, label, icon: Icon }) => (
+            <li key={label}>
               <a
-                href={link.href}
+                href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="transition hover:text-brand-600"
+                className="inline-flex items-center gap-2 transition hover:text-brand-600"
               >
-                {link.label}
+                <Icon />
+                {label}
               </a>
             </li>
           ))}
@@ -83,7 +91,7 @@ export default function Footer() {
 
       <div className="border-t border-ink/5">
         <Container className="flex flex-col items-center justify-between gap-2 py-6 text-xs text-muted sm:flex-row">
-          <p>© {new Date().getFullYear()} Breedwise. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} DelhiPups. All rights reserved.</p>
           <p>Adopt, don’t shop. Please support responsible pet ownership.</p>
         </Container>
       </div>

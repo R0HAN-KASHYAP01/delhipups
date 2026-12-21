@@ -30,7 +30,7 @@ export default async function AdminLoginPage({ searchParams }) {
     <div className="flex min-h-screen items-center justify-center bg-cream px-4 py-12">
       <div className="w-full max-w-md rounded-3xl bg-white p-8 shadow-sm ring-1 ring-ink/5">
         <p className="font-display text-2xl font-semibold text-brand-600">
-          Breedwise
+          DelhiPups
         </p>
         <h1 className="mt-4 font-display text-3xl font-semibold">
           Admin sign in
