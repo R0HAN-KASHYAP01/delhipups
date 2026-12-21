@@ -82,7 +82,7 @@ export default function BreedTable({ breeds }) {
   const [busyId, setBusyId] = useState(null);
   const [toDelete, setToDelete] = useState(null);
 
-  function toggle(breed, field, label) {
+  function toggle(breed, field) {
     const next = !breed[field];
     setBusyId(breed.id);
     startTransition(async () => {
@@ -153,14 +153,12 @@ export default function BreedTable({ breeds }) {
                         )}
                       </div>
                       <div className="min-w-0">
-                                              <Link
-                        href={`/admin/breeds/${breed.id}/preview`}
-                        aria-label={`Preview ${breed.name}`}
-                        title="Preview"
-                        className="rounded-full p-2 text-muted transition hover:bg-cream hover:text-ink"
-                      >
-                        <Eye size={16} aria-hidden="true" />
-                      </Link>
+                        <Link
+                          href={`/admin/breeds/${breed.id}/edit`}
+                          className="block truncate font-medium hover:text-brand-700"
+                        >
+                          {breed.name}
+                        </Link>
                         <p className="flex items-center gap-1 text-xs capitalize text-muted">
                           <TypeIcon size={12} aria-hidden="true" />
                           {breed.animal_type}
@@ -200,14 +198,24 @@ export default function BreedTable({ breeds }) {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`View ${breed.name} on the site`}
+                          title="View on site"
                           className="rounded-full p-2 text-muted transition hover:bg-cream hover:text-ink"
                         >
                           <ExternalLink size={16} aria-hidden="true" />
                         </Link>
                       )}
                       <Link
+                        href={`/admin/breeds/${breed.id}/preview`}
+                        aria-label={`Preview ${breed.name}`}
+                        title="Preview"
+                        className="rounded-full p-2 text-muted transition hover:bg-cream hover:text-ink"
+                      >
+                        <Eye size={16} aria-hidden="true" />
+                      </Link>
+                      <Link
                         href={`/admin/breeds/${breed.id}/edit`}
                         aria-label={`Edit ${breed.name}`}
+                        title="Edit"
                         className="rounded-full p-2 text-muted transition hover:bg-cream hover:text-ink"
                       >
                         <Pencil size={16} aria-hidden="true" />
@@ -217,6 +225,7 @@ export default function BreedTable({ breeds }) {
                         onClick={() => setToDelete(breed)}
                         disabled={isPending}
                         aria-label={`Delete ${breed.name}`}
+                        title="Delete"
                         className="rounded-full p-2 text-muted transition hover:bg-red-50 hover:text-red-600 disabled:opacity-50"
                       >
                         <Trash2 size={16} aria-hidden="true" />
